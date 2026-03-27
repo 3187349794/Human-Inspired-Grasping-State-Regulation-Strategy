@@ -239,7 +239,7 @@ python train_kfold.py
 
 ---
 
-## Module 4: Gripper Control (`src/Robotiq_control/`)
+## Gripper Control (`src/Robotiq_control/`)
 
 This module contains the hardware control code for closed-loop grasping experiments.
 
@@ -276,11 +276,6 @@ python capture_initial_frames.py
 python closed_loop_controller.py
 ```
 
----
-
-## Dataset and Pretrained Models
-
-The dataset and pretrained model weights are available at: XXXXXX
 
 ---
 
